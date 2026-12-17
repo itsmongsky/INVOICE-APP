@@ -33,8 +33,8 @@ Aplikasi web berbasis wizard (multi-step) untuk mencatat pembuatan Resi Pengirim
 1. Clone repo:
 
 ```bash
-git clone https://github.com/Mongsky04/invoice-app.git
-cd invoice-app
+git clone https://github.com/itsmongsky/INVOICE-APP.git
+cd INVOICE-APP
 ```
 
 2. Copy file environment:
